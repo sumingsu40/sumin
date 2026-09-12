@@ -2,7 +2,7 @@
 *Undergraduate Researcher @Intelligent Systems Networking Lab, Dongguk University*
 
 [![Lab Profile](https://img.shields.io/badge/Lab_Profile-Dongguk_iSN-E87722?style=flat-square)](https://isn.dongguk.edu/people/sumin-han.html)
-[![Email](https://img.shields.io/badge/Email-anonymous40@dgu.ac.kr-5D8AA8?style=flat-square)](mailto:anonymous40@dgu.ac.kr)
+[![Email](https://img.shields.io/badge/Email-sumiin@dgu.ac.kr-5D8AA8?style=flat-square)](mailto:sumiin@dgu.ac.kr)
 [![GitHub](https://img.shields.io/badge/GitHub-sumingsu40-5D6D7E?style=flat-square)](https://github.com/sumingsu40)
 
 ## About Me
