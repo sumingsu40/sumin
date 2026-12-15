@@ -1,5 +1,5 @@
 # Sumin Han
-*M.S. Student @Intelligent Systems & Networking (iSN) Lab, Dongguk University*
+*Graduate Researcher @Intelligent Systems & Networking (iSN) Lab, Dongguk University*
 
 [![CV](https://img.shields.io/badge/CV-sumiinhan.github.io-1E3A6E?style=flat-square)](https://sumiinhan.github.io/)
 [![Lab Profile](https://img.shields.io/badge/Lab_Profile-Dongguk_iSN-E87722?style=flat-square)](https://isn.dongguk.edu/people/sumin-han.html)
